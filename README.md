@@ -3,15 +3,15 @@
 The desktop app for Florida uncontested dissolutions with children. This page holds the installers and
 updates only.
 
-## Download version 4.0.0
+## Download version 5.0.0
 
-Released November 23, 2026. Choose the file for your computer:
+Released November 30, 2026. Choose the file for your computer:
 
 | Computer | Download |
 | --- | --- |
-| Mac with Apple Silicon (M1 or later) | [LeanPractice.Divorce_4.0.0_aarch64.dmg](https://github.com/Q4Justice/leanpractice-divorce-desktop-releases/releases/download/v4.0.0/LeanPractice.Divorce_4.0.0_aarch64.dmg) |
-| Mac with Intel | [LeanPractice.Divorce_4.0.0_x64.dmg](https://github.com/Q4Justice/leanpractice-divorce-desktop-releases/releases/download/v4.0.0/LeanPractice.Divorce_4.0.0_x64.dmg) |
-| Windows 10 or 11 | [LeanPractice.Divorce_4.0.0_x64-setup.exe](https://github.com/Q4Justice/leanpractice-divorce-desktop-releases/releases/download/v4.0.0/LeanPractice.Divorce_4.0.0_x64-setup.exe) |
+| Mac with Apple Silicon (M1 or later) | [LeanPractice.Divorce_5.0.0_aarch64.dmg](https://github.com/Q4Justice/leanpractice-divorce-desktop-releases/releases/download/v5.0.0/LeanPractice.Divorce_5.0.0_aarch64.dmg) |
+| Mac with Intel | [LeanPractice.Divorce_5.0.0_x64.dmg](https://github.com/Q4Justice/leanpractice-divorce-desktop-releases/releases/download/v5.0.0/LeanPractice.Divorce_5.0.0_x64.dmg) |
+| Windows 10 or 11 | [LeanPractice.Divorce_5.0.0_x64-setup.exe](https://github.com/Q4Justice/leanpractice-divorce-desktop-releases/releases/download/v5.0.0/LeanPractice.Divorce_5.0.0_x64-setup.exe) |
 
 **Mac:** open the `.dmg` and drag the app into **Applications**, then open it from Applications.
 The first time, macOS says it can't verify the app. Close that message, open **System Settings ›
@@ -24,144 +24,100 @@ PC, choose **More info › Run anyway**.
 Step-by-step instructions with screenshots, first-time setup and troubleshooting:
 **[Installation guide](docs/INSTALL.md)**.
 
-### What's new in 4.0.0
+### What's new in 5.0.0
 
-- The income tax estimate now counts the child and dependent care credit for the child care the IRS custodial parent
-  pays on Child support, and the refundable credits: the refundable part of the child tax credit and the earned income
-  credit. A lower-income parent's estimate can then be a refund, shown as a negative amount with "refund" beside it,
-  which raises net income for child support and alimony. "Count refundable credits" on Taxes leaves the refundable ones
-  out for a case. The tax worksheet shows each credit on its own row with how it is worked out, and Child support, the
-  financial affidavit and the child support guidelines worksheet say when a figure is a refund. These come with the new
-  calculations (version 2026.15); a saved case keeps its figures until you review and apply them.
-- New calculations (version 2026.15): when nobody is chosen to claim a child in Child tax benefits, the income tax
-  estimate now counts that child's child tax credit, or the $500 credit for other dependents, for the parent with more
-  overnights, the IRS custodial parent, as federal law does when no Form 8332 is signed. The earlier calculations
-  counted it for nobody. Child support's income tax line, Child tax benefits, the tax worksheet and the financial affidavit's
-  dependents line say so. The agreement paragraph, Child tax benefits' choices and deviation factor 8 still treat the
-  child as not chosen. Saved cases show "Newer calculations are available" and keep their figures until you review and
-  apply them; the estimate is lower for the custodial parent, and child support changes only where a parent's income
-  tax line is the estimate.
-- Overnights can be typed in half nights on Child support: 182.5 and 182.5 for an even split. The child support
-  worksheet then uses 50% each, and Form 12.902(e) prints 182.5. Counts from the parenting plan stay whole nights.
-- At equal overnights, the IRS custodial parent is now the parent with the higher adjusted gross income, as federal
-  law provides, instead of the first party; in a leap-year calendar count, 183 nights each of 366 count as equal.
-  Head of household, the child tax credit for a child nobody is chosen to claim, and who signs Form 8332 follow it.
-  Child tax benefits explains who the custodial parent is and why when the overnights are equal or within a week.
-  These come with the new calculations (version 2026.15).
-- Income that isn't taxed can be entered for what it is. On Income and expenses, disability benefits, pension,
-  interest and dividends, and other income each have "By kind": VA disability compensation, Social Security
-  disability, benefits from a disability policy the person paid for, a VA pension, other VA benefits such as
-  dependency and indemnity compensation, and tax-exempt interest. Each kind says how it is taxed, and the income tax
-  estimate follows: VA benefits, a policy the person paid for and tax-exempt interest aren't taxed, and Social Security
-  disability is taxed with Social Security. The line stays the total, so gross income, child support, alimony and the
-  financial affidavit don't change. The AI assistant puts a VA benefits letter's compensation on its kind. These come
-  with the new calculations (version 2026.15); nothing changes in a saved case until a line is split.
-- Fixed: the term sheet's sentence on claiming a child only while current in support named the parent receiving
-  support as the one who signs Form 8332, even when the paying parent was the IRS custodial parent. With the new
-  calculations it names the custodial parent, and no signer when the paying parent is the custodial parent.
-- New calculations (version 2026.15): when a child's claim alternates between the parents, each parent's income tax
-  estimate is now the average of a year they claim the child and a year they don't, so child support no longer depends
-  on whether the agreement starts in an even or an odd year. Taxes shows the average credit and tax, with tabs to see
-  each year's, Child support shows each year's support beside the one used, with tabs to see each year's worksheet,
-  and Income and expenses shows
-  each year's income tax and net income under the averaged figures. The child support guidelines worksheet (Form
-  12.902(e)) uses the average, with an Exhibit A that sets each year beside it, and deviation factor 8's drafted reason
-  gives both years. Saved cases with an alternating child keep their figures until you review and apply the new
-  calculations; child support changes only where a parent's income tax line is the estimate.
-- The income tax line is the estimate unless you choose otherwise. New cases start on it for both parents, and child
-  support deducts the estimate worked out on Taxes from filing status and dependents. The pay stub helper and the AI
-  assistant still save the withheld figure from a pay stub, but no longer switch the line to it: Income and expenses
-  shows "Estimated" with "Use the withheld figure instead", and "Use the estimate" switches back. A line you marked
-  Withheld or Saved as adjusted keeps its figure. With the new calculations (version 2026.15), a saved case whose
-  income tax line was never marked deducts the estimate instead of the figure typed on it; Review changes shows each
-  parent's "Income tax deducted" before and after, and nothing changes until you apply them. The sample case is now on
-  the estimate too.
-- Dates are typed the way you write them: 3/4/19, 030419, March 4, 2019 or 2019-03-04 all become 03/04/2019 when
-  you move to the next field, and every date in the app shows as MM/DD/YYYY. A two-digit year on a date of birth or
-  marriage never lands in the future, so 5/2/84 is 1984. Dates you schedule (support and alimony starts, the
-  parenting plan's dates, the course dates, service and reply dates) have a calendar button, with the month and year
-  as lists. A date the field can't read stays as you typed it, with "Format date as MM/DD/YYYY." or "Invalid date."
-  under it, and nothing is saved until it is corrected.
-- New cases start with Division set to Domestic Relations, for the court forms' caption. Change what new cases
-  start with in Settings, under New cases, or clear it to start them blank. Cases already saved keep their division.
-- "How is this calculated?" is easier to read. A sum now shows one amount per line, with a heavy rule above the
-  total and a column for each spouse who has figures, instead of a line of code-style text. The result is said in
-  words ("So Daniel pays Camille $25,710.00"), agreed child support lists the rules it checked, such as the written
-  finding for a deviation over 5%, and the foot gives the citation and, when the figures come from another step,
-  which step.
-- Fixed: on equitable distribution set to after-tax values, "How is this calculated?" for marital property received
-  and the net marital estate left out the tax on assets sold or cashed out, so its working didn't add up to the
-  figure shown.
-- Court forms is now Forms and letters, and it has Form 12.932, the certificate of compliance with mandatory
-  disclosure, for your client. The app writes the form's own words and lists every document your client produced
-  under its item, in full: each account's statements and their months, the tax returns with their W-2s and 1099s,
-  the pay stubs by pay date. An item with gaps ends with what isn't produced yet. Account numbers follow Rule 2.425:
-  no digits for bank and card accounts, the last four for retirement, loan and insurance accounts, and children by
-  their initials. Save it as a PDF, whose blanks you can type into, or as a Word file to edit. Beside the form,
-  Items lists what is still open first; click one to see what the form says about it.
-- A request for documents for each party, under Letters on Forms and letters, or from the Disclosure checklist's
-  "Request in Word…". It lists every document the checklist still asks for, grouped under plain headings, the
-  documents that need a second look with both figures, and the questions for your client. It goes to your client, to
-  the other side's counsel, or to a party without counsel, each with its own opening; to the other side each item
-  names its part of Rule 12.285. Choose the reply-by date and save it as a Word file; nothing is sent from the app.
-- An intake list for your client, under Letters, or from Case documents before a folder is linked: what to bring for
-  mandatory disclosure, before any file exists. It lists what everyone brings, then what the case already shows
-  (deeds for a home, retirement statements, the children's costs), then anything else they may have, each with its
-  months counted back from today. Save it as a Word file with your letterhead.
-- The AI assistant can answer what a party has produced or still owes under mandatory disclosure ("What is Camille
-  still missing?"), from the Disclosure checklist, with links to the pages of the documents that count.
-- The MSA term sheet has moved to Forms and letters, as a row of its own under Agreement, and Agreement terms links to
-  it. The row says whether it's ready or how many blanks are left, and when you last saved it. Preview and save opens
-  it as pages laid out the way its Word file is, with each blank listed beside them and a link to the step that fills
-  it. Save it as a PDF to send or print, or as a Word file to complete the agreement from. Copy text and the .md
-  download are gone.
-- Fixed: a source the AI assistant gives for a file attached to the chat (a link in its answer, or the file and page
-  on a proposed change) now opens that file on the cited page, with the figure marked, while the case stays open.
-  Attachments still aren't saved: once the case is closed, the source says so and how to keep it, rather than that
-  the file has left the documents folder.
-- Fixed: in a fillable PDF, such as the court's financial affidavit, a figure the AI assistant cited wasn't marked on
-  the page ("isn't on this page as written"), because a typed value is held in the form's field and not in the
-  page's text. The viewer now finds it in the form's fields too and marks the field, for an attached file and for one
-  in the documents folder.
-- Fixed: a cited figure on a scanned page (a picture, with no text the AI assistant has read from it) opened with
-  "isn't on this page as written", though it was there in the picture. The page now says it is a picture and the figure
-  can't be marked on it, so find it by eye.
-- Fixed: importing a case file from a state this version doesn't cover, or one that uses calculations from a newer
-  version, showed "This case couldn’t be opened". It now opens read-only with a note saying why, as it does from
-  the case list, and the file is kept as it was for the version that can open it. The case list now marks a case
-  from another state "(another state, read-only)" rather than "(newer version, read-only)".
-- Child support shows Form 12.902(e) line by line, starting with how each parent's net income is worked out from the
-  financial affidavit: each income and deduction line, with alimony from this case on lines 9a and 25a when it is
-  counted, marked "for child support" beside the affidavit's own totals. Each input sits on the form's line that takes
-  it, with the affidavit's line 40, 50 or 51 under it, and the overnights, the schedule lookup, the noncovered costs
-  choice and the deviation are in the table too. Who claims each child and what the income tax line deducts are in
-  line 18's "How is this calculated?".
-- New calculations (version 2026.15): on Child support, child care, the children's health insurance and noncovered
-  medical costs come from each parent's financial affidavit (lines 40, 50 and 51). Click Override in the worksheet to
-  type another figure; it shows the affidavit's figure and the support that figure would give, and Clear goes back to
-  the affidavit. Net income on line 1 can be overridden too, such as for imputed income. The count of overridden
-  figures above the worksheet goes to each in turn. Figures typed on Child support before stay, as overrides. Form
-  12.902(e), the "How is this calculated?" panels and the Taxes worksheet's children's premium follow the same figures,
-  and the pay stub helper and the AI assistant put the children's share of a health premium on the affidavit's line 50.
-  The sample case has Camille's child care on her line 40.
-- Case and parties: each child is entered in one place. The Children section has a card for each child that opens and
-  closes; a closed card shows a one-line summary, and a child who still needs something opens on its own and says what's
-  missing. Each card has "About" (full legal name, name in the agreement, place of birth, sex, and the date of birth
-  with the age and support end under it) and "Where … has lived", with a bar showing each address across the 5 years
-  and any gaps; clicking an address on the bar shows its details.
-- "Sort oldest first" puts the children in birth order when they aren't; the order carries to the UCCJEA affidavit text
-  and the term sheet. Remove asks first, and a child who shared the first child's addresses keeps them when the first
-  child is removed or the order changes.
-- A child's addresses are entered as on the form: the present address on top, then "Add earlier address", which fills
-  in the end date. Each gap in the 5 years shows where it falls, with a button to add an address for those dates.
-  Address dates can't be after today, and an end can't be before its start.
-- A child's date of birth can't be after today. The high-school box now reads "Still in high school at 18 and expected to
-  graduate before 19".
-- A child's place of birth can be outside the US, and the child's sex is typed: Female and Male are suggested, and
-  anything else, such as "Not stated", prints as typed.
-- Connect the AI assistant with your email address instead of pasting a key. The app asks for it once when you open
-  it, and Settings → AI assistant can change it at any time. If LeanPractice replaces your firm's key, the app picks
-  up the new one by itself. A key you pasted before keeps working until you connect with your email.
+- New calculations (version 2026.16): below $100,000 of taxable income, the income tax estimate takes the tax before
+  credits from the IRS Tax Table, in whole dollars, as the tax return does, rather than working the rates out to the
+  cent. Each estimate moves by a few dollars a year, and child support by a few cents a month. "How is this
+  calculated?" on Taxes names the table's row and column, the tax worksheet shows the row under "Tax before credits",
+  and the tax on an asset sold shows the capital gain worksheet's lines. From $100,000 the rates apply as before.
+  Saved cases keep their figures and show "Newer calculations are available" until you review and apply them.
+- Taxes: a parent who has remarried, or will be married by December 31, can file married filing jointly with the new
+  spouse. Choose "Married filing jointly with a new spouse" as the filing status and enter the new spouse's income in
+  the New spouse section. The parent's income tax is their share of the joint return's tax, by their share of the
+  couple's gross income, and the tax worksheet shows the joint return, the share and what the parent would owe filing
+  separately. The new spouse's income counts only in the tax, never as the parent's income. If it is left blank it is
+  taken as $0, with a note; choose Married filing separately when it isn't known. These come with the new calculations
+  (version 2026.16); a saved case keeps its figures until you review and apply them. Besides the Tax Table's change
+  above, only a case that already has married filing jointly saved calculates differently.
+- The AI assistant can propose the new spouse's figures from a joint Form 1040, and Case documents treats a joint
+  return of one party with someone else as that party's document.
+- A clearer top of the window. Outside a case, the bar across the top holds only LeanPractice, which goes to your cases,
+  and Settings. Inside a case it adds what acts on that case: back to Cases, the case picker, whether it is saved, the
+  AI assistant, History, Export and a ⋯ menu with Show in Finder and Delete case. New case is on the cases list.
+- Each case on the cases list has a ⋯ menu to export it, show its file in Finder (File Explorer on Windows) or delete
+  it, without opening it first.
+- Deleting a case now moves it, with its version history, to the Trash (the Recycle Bin on Windows) instead of
+  deleting it for good, and Undo puts it back right away.
+- Child tax benefits: you can choose the IRS custodial parent. Automatic, selected by default, is the parent with more
+  overnights, or at equal overnights the one with the higher adjusted gross income, as before. Choose a parent when the
+  actual year differs from the parenting plan: at 182.5 overnights each, the parent with the 183rd night; absences; or
+  a parent who works at night and so has the children more days, though not more nights. Head of household, the earned income credit, the child and dependent care credit and
+  the child tax credit for a child nobody is chosen to claim move to the parent chosen, and so can child support,
+  through the income tax line; the overnights in child support don't change. A parent chosen with fewer overnights gets
+  a warning. The AI assistant can make the choice only when you tell it which parent. This comes with the new
+  calculations (version 2026.16); no saved case changes unless you choose a parent.
+- Taxes: the tax worksheet's first row names the IRS custodial parent in each column, with the reason, and links to the
+  choice on Child tax benefits.
+- Taxes: head of household chosen for a parent who isn't the IRS custodial parent gets a warning under the filing
+  status and in the open items: that parent can be head of household only through another dependent in their home or
+  a dependent parent. The estimate keeps head of household as chosen.
+- The AI assistant's panel can be dragged wider or narrower by its left edge, and keeps that width on this computer;
+  double-click the edge for the usual width. It opens 350 pixels wide, and it now sits against the window's right edge, under the top bar.
+- The steps follow the order a case is usually worked: Case and parties, Income and expenses, Taxes, Parenting plan,
+  Equitable distribution, Alimony, Child support, Agreement terms. Your figures don't change.
+- Less to read on each step. The step list shows each step's name only, and each step opens on its title with its
+  forms and statutes beside it, without a paragraph on what the step is for. Notes that explain a field are behind the
+  ? beside its name; notes that warn stay under the field. "No open items" no longer shows at the end of a step with
+  nothing to check, and the UCCJEA affidavit's text opens closed, with its Copy button above it.
+- Export is now a menu: Export full case… saves the case file as before, and Export for support (anonymized)… saves a
+  file to email to LeanPractice with your note and a copy of the case in which every name, address, phone number,
+  email, account number and typed note is replaced. Amounts and dates stay as they are, so we can see the same figures
+  you do. You see everything the file holds before you save it. Case documents and History aren't included.
+- Case and parties shows the two parties side by side, field for field, so each field sits beside the same field for
+  the other party. Party A is the Petitioner, on the left; the "Role in case" choice is gone. Counsel comes last.
+
+- Forms and letters now fills Form 12.902(d), the UCCJEA affidavit, from Case and parties, for the party who files:
+  each child's name, place and date of birth, sex and residences with who they lived with, items 2 to 5, the
+  certificate of service and the signature block. The date and the notary's block stay blank for signing. What doesn't
+  fit on the form (a fourth child, a seventh address, a second proceeding, a fourth person) goes on a continuation page
+  after it.
+- Case and parties asks UCCJEA items 2 to 5 line by line, as the form does: answering Yes opens the form's lines for
+  each proceeding or person, with the children chosen from the case. Details typed before in one box are still shown
+  under the item, but don't print on the form; move them into the lines. The text to copy is replaced by a link to the
+  form. The warning "answered yes but has no details" goes once a line of the item is filled.
+- Health premiums: how each premium is paid is now set beside it on Income and expenses, with a chip under the
+  parent's own premium (line 23) and the children's (line 50): Before tax, Before tax with FICA still withheld, After
+  tax, or Self-employed. Each premium has its own setting. The tax worksheet shows them and can override one for the
+  estimate, with a line saying what Income and expenses gives; Child support's line 16b shows the children's,
+  read-only. These come with the new calculations (version 2026.16).
+- New calculations (version 2026.16): FICA Calculate on Income and expenses leaves out health premiums taken from pay
+  before tax, as federal law does, and shows them coming off. The FICA rows keep what they hold until you press Use
+  these figures again; Review changes lists the new offer. Premiums count as before tax only up to the wages, and not
+  at all for a parent with no wages or business income, so the income tax estimate rises for such a parent. With both
+  wages and business income, the self-employment tax counts the wages less those premiums. In the app's test cases
+  the FICA offer changes in about one in ten and the estimate in a few; no child support figure changes unless the
+  income tax line is the estimate for a parent in one of those cases.
+
+- New calculations (version 2026.16) count holidays and breaks as rows, each with its first and last night and who has
+  it. A break runs from the night of the last day of classes to the night before classes resume. Where two holidays
+  or breaks share a night, the shorter one has it. Two of the parenting plan form's rules can be counted: three weekends in a row, and the weekend parent keeping a holiday next to the weekend. New cases use these
+  calculations. A saved case keeps its figures, and shows "Newer calculations are available", until you review and
+  apply them; applying them carries its holidays over with the same dates, so its overnights stay the same unless two
+  of its holidays share a night.
+- The parenting plan step has one Holidays and breaks table, with summer in it. Add any holiday from the list or one of
+  your own, set its first and last night, and choose who has it: one parent, alternating years, split in two portions,
+  or summer's weeks. A row can be daytime only, winter or Thanksgiving break can keep the regular schedule with only
+  the holidays in them, and the other parent can keep their regular weekends during a long break. Rows stay where they
+  are while you change their dates; "Sort by date" puts them in date order when you want it. Breaks have no default
+  dates, since every school's calendar differs: type the school's, and they're kept every year. "Set a rule…" on a
+  row's ⋯ menu sets dates that repeat by a rule, such as the 1st Friday of June or 3 days before Memorial Day. On a
+  saved case, the Parenting plan step offers the new table with an Update button. The MSA term sheet lists each holiday and break with who has it,
+  its nights and that year's dates.
+- The AI assistant can fill in the holidays and breaks table: from your description, a signed parenting plan or a
+  school calendar attached to the chat. It proposes each row's dates and who has it, says what it left on the regular
+  schedule and what it can't keep (such as exchange times), and the review shows what accepting does to the year's
+  overnights and child support.
 
 [All versions](https://github.com/Q4Justice/leanpractice-divorce-desktop-releases/releases)
 
