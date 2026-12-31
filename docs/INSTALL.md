@@ -56,8 +56,10 @@ The file goes to your **Downloads** folder. You don't need a GitHub account to d
 ## 2a. Install on a Mac
 
 1. Open **Downloads** and double-click the `.dmg` file, for example
-   `LeanPractice.Divorce_1.1.0_aarch64.dmg`. A window opens with the app and an **Applications** folder.
-2. **Drag LeanPractice Divorce onto the Applications folder.**
+   `LeanPractice.Divorce_1.1.0_aarch64.dmg`. A window opens with the app and an **Applications** folder,
+   and in versions after 7.1.0 an arrow from one to the other.
+2. **Drag LeanPractice Divorce onto the Applications folder.** If your Mac says it is already there, choose
+   **Replace**. Your cases are kept in their own folder and aren't touched.
 3. Close the window, then eject the disk image: in Finder's sidebar, click the ⏏ next to
    **LeanPractice Divorce**. You can delete the `.dmg` from Downloads.
 4. Open **Applications** and double-click **LeanPractice Divorce**.
